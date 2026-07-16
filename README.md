@@ -1,16 +1,119 @@
-# React + Vite
+# Creator Space
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A modern full-stack creator management platform built with **React.js**, **Firebase**, **Cloud Firestore**, **Tailwind CSS**, and **Vite**.
 
-Currently, two official plugins are available:
+---
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## Live Demo
 
-## React Compiler
+**Website:** https://creators-space-777.web.app
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
 
-## Expanding the ESLint configuration
+## About the Project
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+Creator Space is a cloud-based creator management platform designed to help digital creators organize and manage their workflow through a centralized dashboard.
+
+The platform enables users to manage portfolios, plan content, track brand collaborations, monitor revenue, organize digital assets, and streamline creator workflows using a clean, intuitive, and scalable interface.
+
+Built with React.js and Firebase, Creator Space leverages cloud-based services for secure authentication, real-time database management, and seamless deployment.
+
+---
+
+## Key Features
+
+* Secure user authentication
+* Portfolio management
+* Content planning
+* Brand deals management
+* Revenue tracking
+* Digital asset management
+* AI Studio
+* Recent activity tracking
+* Real-time Cloud Firestore integration
+* Firebase Hosting deployment
+
+---
+
+## Technology Stack
+
+| Category       | Technologies                |
+| -------------- | --------------------------- |
+| Frontend       | React.js, JavaScript (ES6+) |
+| Styling        | Tailwind CSS                |
+| Authentication | Firebase Authentication     |
+| Database       | Cloud Firestore             |
+| Deployment     | Firebase Hosting            |
+| Build Tool     | Vite                        |
+
+---
+
+## Project Structure
+
+```text
+src/
+├── assets/
+├── components/
+├── firebase/
+├── pages/
+├── utils/
+├── App.jsx
+└── main.jsx
+```
+
+---
+
+## Getting Started
+
+### Clone the repository
+
+```bash
+git clone https://github.com/meghyyy3/creator-space.git
+```
+
+### Navigate to the project directory
+
+```bash
+cd creator-space
+```
+
+### Install dependencies
+
+```bash
+npm install
+```
+
+### Start the development server
+
+```bash
+npm run dev
+```
+
+---
+
+## Future Roadmap
+
+The next version of Creator Space will include:
+
+* Persistent dashboard layout
+* Fully responsive mobile interface
+* Edit and update functionality across all modules
+* Enhanced Recent Activity management
+* Firebase Storage integration for media uploads
+* Dashboard analytics and visual reports
+* Improved AI-powered productivity features
+* UI/UX and performance enhancements
+
+---
+
+## Repository
+
+**Source Code:**
+https://github.com/meghyyy3/creator-space
+
+**Live Application:**
+https://creators-space-777.web.app
+---
+
+## License
+
+This project is intended for learning, demonstration, and portfolio purposes.
